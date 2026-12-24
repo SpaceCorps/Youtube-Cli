@@ -1,17 +1,21 @@
-# Youtube CLI
+# YouTube CLI: scrape YouTube videos and channels from your terminal
+
+[![YouTube CLI: scrape YouTube videos and channels from your terminal](docs/og-image.png)](https://spacecorps.github.io/Youtube-Cli/)
 
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/Youtube-Cli?color=blue&label=version)](https://github.com/SpaceCorps/Youtube-Cli/releases/latest)
 [![CI](https://github.com/SpaceCorps/Youtube-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/Youtube-Cli/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-online-success)](https://spacecorps.github.io/Youtube-Cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A blazing fast, native command-line tool and agent interface for searching and scraping YouTube videos, channels, playlists, and streams via [Apify](https://apify.com). Built in native Rust 2024 for developers and autonomous AI agents.
+**YouTube CLI** is a command-line YouTube scraper. It searches and collects videos, channels, playlists and subtitles through [Apify](https://apify.com) and prints clean YAML or JSON for scripts and AI agents. It is one native Rust binary; you need an Apify API token.
+
+[Install](#installation) · [Quickstart](#quickstart) · [Commands](#command-reference) · [Documentation](https://spacecorps.github.io/Youtube-Cli/) · [AI agent guide](https://spacecorps.github.io/Youtube-Cli/llms.txt)
 
 ---
 
 ## Highlights
 
-- ⚡ **Sub-3ms Startup**: Compiled as a native static binary with zero runtime dependencies. Cold-starts in ~1–3 ms.
+- ⚡ **Single Native Binary**: Written in Rust, with no .NET, Node.js or Python runtime to install.
 - 🔐 **OS Keystore Integration**: `youtube login` stores API tokens securely in native OS vaults (macOS Keychain, Linux Secret Service / Keyutils, Windows DPAPI).
 - 🎬 **Comprehensive Scraping**: Scrape individual videos, channels, playlists, hashtags, and search queries with full subtitle download support.
 - 🤖 **AI Agent Native**: Structured YAML by default for terminal readability, `--json` for tool loops and `jq`, structured error envelopes, and built-in `youtube agent-readme`.
@@ -151,6 +155,19 @@ youtube scrape "https://www.youtube.com/watch?v=dQw4w9WgXcQ" --download-subs --s
   - `5`: `rate_limited` (back off)
   - `6`: `invalid_input`
   - `7`: `no_account`
+
+---
+
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [TikTok CLI](https://github.com/SpaceCorps/TikTok-Cli) | Profiles, videos, hashtags and search results via Apify. |
+| [Twitter / X CLI](https://github.com/SpaceCorps/Twitter-Cli) | Search and scrape tweets, profiles and threads via Apify. |
+| [Reddit CLI](https://github.com/SpaceCorps/Reddit-Cli) | Search and scrape Reddit communities, posts and comments via Apify. |
+| [Exa CLI](https://github.com/SpaceCorps/Exa-Cli) | Neural search and web retrieval with the Exa API. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
 
 ---
 
