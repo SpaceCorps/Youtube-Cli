@@ -173,4 +173,4 @@ See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [Spac
 
 ## License
 
-MIT License. Copyright (c) 2026 SpaceCorps. Originally authored by Niels Bosma (`nielsbosma/Youtube.Console`).
+MIT License. Copyright (c) 2027 SpaceCorps. Originally authored by Niels Bosma (`nielsbosma/Youtube.Console`).
